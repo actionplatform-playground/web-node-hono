@@ -1,0 +1,18 @@
+[project]
+name = "web-node-hono"
+type = "web"
+stack = "node"
+template = "hono"
+ci = "github"
+language = "node"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-node-hono"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
